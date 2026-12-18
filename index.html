@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F3F7F4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B110E" media="(prefers-color-scheme: dark)">
+<title>WordDuet: Two-Way Flashcards for Polish and English</title>
+<meta name="description" content="WordDuet is a flashcard app for iPhone that asks every Polish and English word both ways, with spaced repetition, a daily goal and a streak. No account, works offline.">
+<link rel="canonical" href="https://ivanzakharanka.github.io/wordduet/">
+<link rel="icon" type="image/png" sizes="96x96" href="images/icon-96.png">
+<link rel="apple-touch-icon" href="images/icon-180.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WordDuet">
+<meta property="og:title" content="WordDuet: two-way flashcards for Polish and English">
+<meta property="og:description" content="Flashcards for iPhone that ask every word both ways. Your words stay on your iPhone.">
+<meta property="og:url" content="https://ivanzakharanka.github.io/wordduet/">
+<meta property="og:image" content="https://ivanzakharanka.github.io/wordduet/images/icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "WordDuet",
+  "description": "Flashcards for iPhone that ask every Polish and English word both ways, with spaced repetition, a daily goal and a streak.",
+  "url": "https://ivanzakharanka.github.io/wordduet/",
+  "image": "https://ivanzakharanka.github.io/wordduet/images/icon-512.png",
+  "operatingSystem": "iOS 27.0 or later",
+  "applicationCategory": "EducationalApplication",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "author": { "@type": "Person", "name": "Ivan Zakharanka" }
+}
+</script>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="images/icon-96.png" width="96" height="96" alt="">WordDuet</a>
+    <nav class="nav-links" aria-label="Sections">
+      <a class="wide" href="#how">How it works</a>
+      <a href="#questions">Questions</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div>
+      <p class="eyebrow">Flashcards for iPhone · Polish and English</p>
+      <h1>Know every word both ways.</h1>
+      <p class="lead">WordDuet asks each new word from both sides: the word for its translation, and the translation for the word. It counts as known only when you get both right in the same round.</p>
+      <ul class="chips" aria-label="In short">
+        <li>No account</li>
+        <li>Works offline</li>
+        <li>Stays on your iPhone</li>
+      </ul>
+    </div>
+    <div class="duo" role="img" aria-label="A flashcard for the Polish word dziękuję, thank you, passed in both directions">
+      <div class="flash flash--back"></div>
+      <div class="flash flash--front">
+        <span class="flash-dir">Polish</span>
+        <span class="flash-word" lang="pl">dziękuję</span>
+        <span class="flash-answer">thank you</span>
+        <span class="flash-checks"><span>PL → EN</span><span>EN → PL</span></span>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" class="section wrap">
+    <div class="section-head">
+      <h2>Two sides. One round.</h2>
+      <p class="lead">Recognising a word isn’t the same as saying it. A new word moves on only when you pass both directions in one round, and then spaced repetition keeps it fresh.</p>
+    </div>
+    <ol class="path">
+      <li><h3>Queue</h3><p>New words wait here for their turn. You can add as many as you like.</p></li>
+      <li><h3>To learn</h3><p>Each day, your New words a day move here. Get both sides right in one round to pass.</p></li>
+      <li><h3>Practiced</h3><p>Reviewed when they’re due, until you know them well.</p></li>
+      <li><h3>Learned</h3><p>Words you know. They come back now and then, further apart each time.</p></li>
+    </ol>
+    <p class="note">Archive a word to put it aside without deleting it.</p>
+  </section>
+
+  <section id="features" class="section wrap">
+    <div class="section-head">
+      <h2>A few minutes, every day.</h2>
+      <p class="lead">New words arrive at your pace, reviews come when they’re due, and the daily goal is small enough to keep.</p>
+    </div>
+    <div class="grid">
+      <div class="tile">
+        <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="2.5"/><path d="M7 4.5h10"/><path d="M12 11.5v5"/><path d="M9.5 14h5"/></svg></span>
+        <h3>New words a day</h3>
+        <p>Words you add wait in the Queue. Each day, as many as you choose, from 0 to 20 for each language, move to To learn, so new words never pile up.</p>
+      </div>
+      <div class="tile">
+        <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-14.5-4.5"/><path d="M5 3v4h4"/><path d="M4 13a8 8 0 0 0 14.5 4.5"/><path d="M19 21v-4h-4"/></svg></span>
+        <h3>Spaced repetition</h3>
+        <p>Words come back when they’re due, further apart each time you get them right. Miss one and it returns sooner.</p>
+      </div>
+      <div class="tile">
+        <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-3.9 0-7-2.8-7-6.6 0-2.7 1.6-4.6 3.2-6.2.4 1.6 1.3 2.7 2.4 3.2C10.5 7.6 12 4.6 14.5 3c-.2 2.6.8 4.4 2.3 6 1.4 1.4 2.2 3 2.2 5.2 0 3.9-3.1 6.8-7 6.8z"/></svg></span>
+        <h3>A daily goal and a streak</h3>
+        <p>Ten minutes of study a day closes the ring and adds a day to your streak. Month and Year calendars show every day.</p>
+      </div>
+      <div class="tile">
+        <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h3.5c2.5 0 3.6 1.4 5 5s2.5 5 5 5H21"/><path d="M3 17h3.5c1.4 0 2.4-.5 3.2-1.4"/><path d="M14.3 8.4c.8-.9 1.8-1.4 3.2-1.4H21"/><path d="M18.5 4.5 21 7l-2.5 2.5"/><path d="M18.5 14.5 21 17l-2.5 2.5"/></svg></span>
+        <h3>Review all learned</h3>
+        <p>Go through every learned word once, in a shuffled order. Words you miss go back to practice. Stop any time and resume later.</p>
+      </div>
+      <div class="tile">
+        <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><rect x="5" y="11" width="3.5" height="6" rx="1"/><rect x="10.25" y="5" width="3.5" height="12" rx="1"/><rect x="15.5" y="8" width="3.5" height="9" rx="1"/></svg></span>
+        <h3>Stats for each language</h3>
+        <p>Accuracy, study time, right and wrong answers and the Queue, by week, month, six months, year or all time.</p>
+      </div>
+      <div class="tile">
+        <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="M15.5 9a4 4 0 0 1 0 6"/><path d="M18 6.5a7.5 7.5 0 0 1 0 11"/></svg></span>
+        <h3>Hear every word</h3>
+        <p>Words and examples are read aloud by your iPhone’s own voices, even in Airplane Mode. Pick a voice and speed for each language.</p>
+      </div>
+    </div>
+
+    <div class="specs">
+      <div><h3>Tap, then swipe</h3><p>Tap a card to see the answer, swipe right if you knew it and left if you didn’t. Undo takes it back.</p></div>
+      <div><h3>Learn more</h3><p>Done for the day? Learn 5 more from the Queue, on top of the day’s number.</p></div>
+      <div><h3>I forgot this word</h3><p>When a word you knew slips away, send it back to practice from its details.</p></div>
+      <div><h3>Search and sort</h3><p>Find a word by itself or its translation, with or without Polish letters, and sort by most wrong, most shown or A–Z.</p></div>
+      <div><h3>Every answer counted</h3><p>Each word shows how often it was shown, and its right and wrong answers in each direction.</p></div>
+      <div><h3>Your own files</h3><p>Export a full backup, or a word list of each language, whenever you like.</p></div>
+    </div>
+  </section>
+
+  <section id="privacy" class="section wrap">
+    <div class="band">
+      <div class="section-head">
+        <h2>Your words stay on your iPhone.</h2>
+        <p class="lead">There’s no WordDuet account or server, and the app never connects to the internet.</p>
+      </div>
+      <div class="trio">
+        <div>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+          <h3>No account</h3>
+          <p>Nothing to sign up for, and no email asked.</p>
+        </div>
+        <div>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/><path d="M4 4l16 16"/></svg>
+          <h3>No ads or tracking</h3>
+          <p>No ads, no analytics and no tracking of any kind.</p>
+        </div>
+        <div>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg>
+          <h3>Backups you keep</h3>
+          <p>Export a full backup as a file and keep it wherever you like.</p>
+        </div>
+      </div>
+      <a class="more" href="privacy/">Read the Privacy Policy</a>
+    </div>
+  </section>
+
+  <section id="questions" class="section">
+    <div class="read">
+      <div class="section-head">
+        <h2>Questions</h2>
+      </div>
+      <div class="faq">
+        <div class="qa">
+          <h3 id="price">Is WordDuet free?</h3>
+          <p>Yes. There’s nothing to buy inside the app, no subscription and no ads.</p>
+        </div>
+        <div class="qa">
+          <h3 id="stored">Where are my words stored?</h3>
+          <p>On your iPhone, in one file in WordDuet’s own storage: your words, answers, progress, streak and settings. There’s no account and no WordDuet server, and the app never connects to the internet, so nobody else can see your words.</p>
+          <p>Your iPhone’s own backup, to iCloud or a computer, can include WordDuet’s file, as it does for most apps. To leave it out, open the Settings app → your name → iCloud → iCloud Backup → This iPhone, and turn off WordDuet.</p>
+        </div>
+        <div class="qa">
+          <h3 id="backup">How do I back up, or move to a new phone?</h3>
+          <ul>
+            <li><strong>Back up:</strong> in WordDuet, open Settings → Export full backup and save the file off the iPhone, for example in iCloud Drive or on a computer. It holds everything: words, progress, history and the streak.</li>
+            <li><strong>Move or restore:</strong> on the new iPhone, install WordDuet, tap Restore backup on its first screen (or later in Settings → Restore backup) and pick the file. Restoring replaces what’s in WordDuet, after saving a safety copy of it on the iPhone.</li>
+            <li><strong>Your iPhone’s own backup</strong> or Quick Start moves WordDuet’s words along with your other apps, too.</li>
+          </ul>
+          <p>Deleting the app deletes every word, so keep a recent backup somewhere other than the phone.</p>
+        </div>
+        <div class="qa">
+          <h3 id="languages">Which languages?</h3>
+          <p>WordDuet has two decks, Polish and English, each with its own Queue, New words a day, voice and stats. Translations can be in any language you know: English for your Polish words, for example, or your own language for both. The app itself is in English.</p>
+          <p>Speech uses the Polish and English voices on your iPhone. You can download better ones in the Settings app → Accessibility → Read &amp; Speak → Voices, then pick one for each deck in WordDuet’s Settings.</p>
+        </div>
+        <div class="qa">
+          <h3 id="offline">Does it need an account or internet?</h3>
+          <p>No. There’s nothing to sign up for, and WordDuet works fully offline, speech included, in Airplane Mode too.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact wrap">
+    <img src="images/icon-180.png" width="180" height="180" alt="">
+    <h2>Questions, problems, ideas.</h2>
+    <p class="lead">WordDuet is made by one person, Ivan Zakharanka. Write to me about anything in the app. It helps to say which iPhone and iOS version you have, and what you did just before.</p>
+    <a class="button" href="mailto:ivanzakharanka@gmail.com?subject=WordDuet">Write to me</a>
+    <p class="address"><a href="mailto:ivanzakharanka@gmail.com?subject=WordDuet">ivanzakharanka@gmail.com</a></p>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p>WordDuet is made by one person, Ivan Zakharanka. For iPhone with iOS 27 or later.</p>
+    <nav aria-label="More">
+      <a href="privacy/">Privacy Policy</a>
+      <a href="terms/">Terms of Use</a>
+      <a href="mailto:ivanzakharanka@gmail.com?subject=WordDuet">Contact</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

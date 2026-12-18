@@ -1,0 +1,5 @@
+# Search engines read this file only at a host's root, so it takes effect once the site has a domain of its own.
+User-agent: *
+Allow: /
+
+Sitemap: https://ivanzakharanka.github.io/wordduet/sitemap.xml
