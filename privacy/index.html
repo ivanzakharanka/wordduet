@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#F3F7F4" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0B110E" media="(prefers-color-scheme: dark)">
 <title>WordDuet Privacy Policy</title>
-<meta name="description" content="WordDuet keeps your words on your iPhone and collects nothing: no account, no analytics, no tracking and no network.">
+<meta name="description" content="WordDuet keeps your words on your iPhone and collects nothing: no account, no analytics and no tracking. The optional cloud voice sends word text from your iPhone straight to Google, under your own account.">
 <link rel="canonical" href="https://ivanzakharanka.github.io/wordduet/privacy/">
 <link rel="icon" type="image/png" sizes="96x96" href="../images/icon-96.png">
 <link rel="apple-touch-icon" href="../images/icon-180.png">
@@ -40,7 +40,7 @@
         <span class="tile-icon" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/></svg>
         </span>
-        <div><strong>Nothing collected</strong><span class="sub">No account, no analytics, no tracking, no network.</span></div>
+        <div><strong>Nothing collected</strong><span class="sub">No account, no analytics, no tracking. Online only for the cloud voice, if you turn it on.</span></div>
       </li>
       <li>
         <span class="tile-icon" aria-hidden="true">
@@ -52,7 +52,7 @@
   </section>
 
   <article class="read prose article">
-    <p class="meta">Last updated <time datetime="2026-12-18">18 December 2026</time></p>
+    <p class="meta">Last updated <time datetime="2026-12-19">19 December 2026</time></p>
 
     <h2>What WordDuet stores</h2>
     <p>The words you add, each with its translation and, if you write one, an example; the group each word is in; your answers and when you gave them; your study time and streak; and your settings, such as New words a day, the voices and the speed of speech. All of it is kept in one file on your iPhone, in WordDuet’s own storage.</p>
@@ -60,11 +60,21 @@
     <p>Your iPhone’s own backup, to iCloud or to a computer, can include WordDuet’s file under Apple’s terms, as it does for most apps. To leave WordDuet out of iCloud Backup, open the Settings app → your name → iCloud → iCloud Backup → This iPhone, and turn off WordDuet.</p>
 
     <h2>What we collect</h2>
-    <p>Nothing. WordDuet has no account and no server, and it never connects to the internet. It has no analytics, advertising, tracking or crash-reporting tools. We can’t see your words or anything else you do in the app.</p>
+    <p>Nothing. WordDuet has no account and no server. It goes online only for the optional cloud voice described below, and then only to Google, under your own Google account; nothing goes to us. It has no analytics, advertising, tracking or crash-reporting tools. We can’t see your words or anything else you do in the app.</p>
     <p>If you’ve turned on Share With App Developers in the Settings app (Privacy &amp; Security → Analytics &amp; Improvements), Apple may share crash reports with developers under Apple’s own terms. WordDuet itself sends nothing.</p>
 
     <h2>Speech</h2>
     <p>When you tap a speaker, WordDuet reads the word or example aloud with the voices built into iOS. The speech is made on your iPhone, it works in Airplane Mode, and the text isn’t sent anywhere. Nothing plays unless you tap.</p>
+
+    <h2>Cloud voice</h2>
+    <p>WordDuet can instead speak with Google’s Cloud Text-to-Speech voices. This is <strong>off unless you turn it on</strong> in Settings → Cloud voice, and it works only with an API key from your own Google Cloud account. Before anything is sent, WordDuet shows what will be sent and where, and asks you to agree.</p>
+    <ul>
+      <li><strong>What is sent:</strong> only the text of a word or its example, when it plays or when you choose Download all audio, with the name of the voice. To list Google’s voices, only the language. Never translations, answers or anything else.</li>
+      <li><strong>Where it goes:</strong> from your iPhone straight to Google, under your API key and your Google Cloud account. It never passes through us, and we never see it. Google handles it under its terms for your account; see the <a href="https://cloud.google.com/terms/cloud-privacy-notice">Google Cloud Privacy Notice</a>.</li>
+      <li><strong>Your key</strong> is kept in your iPhone’s Keychain, on this iPhone only. It’s never in WordDuet’s file or its backups.</li>
+      <li><strong>The audio</strong> Google sends back is kept on your iPhone, so each text is fetched once and then plays offline. It isn’t in WordDuet’s backups or your iPhone’s iCloud backup. <strong>Delete downloaded audio</strong> in Settings removes it.</li>
+    </ul>
+    <p>Turn the cloud voice off, or remove the key, at any time in Settings. With it off, WordDuet doesn’t connect to the internet.</p>
 
     <h2>Backups and word lists</h2>
     <p><strong>Export full backup</strong> in Settings makes a copy of everything in WordDuet as one file. <strong>Export word list</strong> makes a plain-text CSV file of one language’s words, with each word’s stage and its right and wrong answers. WordDuet hands each file to you, and it goes only where you save or send it, such as Files, iCloud Drive, AirDrop or a computer. There it’s kept under that place’s terms, and it’s yours to keep or delete.</p>
